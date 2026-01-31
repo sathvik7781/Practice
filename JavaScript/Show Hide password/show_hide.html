@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="password" placeholder="Enter your password" id="password" />
+    <input type="button" value="Show" onclick="showHide()" id="btn" />
+    <script>
+      function showHide() {
+        let passwordField = document.getElementById("password");
+        let btn = document.getElementById("btn");
+        if (passwordField.type == "password") {
+          passwordField.setAttribute("type", "text");
+          btn.setAttribute("value", "Hide");
+        } else if (passwordField.type == "text") {
+          passwordField.setAttribute("type", "password");
+          btn.setAttribute("value", "Show");
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,190 @@
+body{
+    margin: 0px;
+    background-color: #eff2f7;
+    font-family: sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.navbar{
+    box-shadow: 0px 1px 6px rgba(0,0,0,0.4);
+    background-color: white;
+    display: flex;
+    padding: 20px 12%;
+    justify-content: space-between;
+    position: sticky;
+    top: 0px;
+}
+.navbar .dropdowns{
+    width:60%;
+    display: flex;
+    justify-content: space-between;
+}
+.dropdowns select{
+    border: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+.navbar-links a{
+    color: #002970;
+    font-family: sans-serif;
+    font-size: 0.8rem;
+}
+.navbar-links .sign-in{
+    background-color: #002970;
+    color: white;
+    padding: 10px 15px 10px 2px;
+    border-radius: 25px;
+    margin-left: 10px;
+}
+.sign-in .fa-user{
+    background-color: #06bbf2;
+    border-radius: 50%;
+    padding: 7px;
+}
+/* .boxes{
+    display:flex;
+    justify-content: space-evenly;
+}
+.boxes .box-item {
+    display: flex;
+    justify-content: space-between;
+}
+.box-item img{
+    width: 30%;
+} */
+.travel-container{
+    background-color: #e8f8fd;
+    padding: 2% 12%;
+}
+.image-block {
+    display: flex;
+    justify-content: space-between;
+}
+.image-block img{
+    width: 100%;
+}
+.image-block .group{
+    display: flex;
+}
+.info-block{
+    background-color: white;
+    border-radius: 10px;
+    margin: 2% 0%;
+    padding: 10px;
+}
+.info-block .details{
+    display:flex;
+    justify-content: space-evenly;
+}
+.details {
+    border-bottom: 1px solid rgba(0,0,0,0.4);
+}
+.details img{
+    width: 15%;
+}
+.offers{
+    display: flex;
+    gap: 20px;
+}
+.investment-container{
+    background-image: url("https://assetscdn1.paytm.com/images/catalog/view/1752666927695.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    display: flex;
+    margin: 2% 12%;
+    padding: 2% 0% 0% 5%;
+    background-color: white;
+    border-radius: 15px;
+}
+.investment-block {
+    width: 85%;
+    margin-top: 3%;
+}
+.investment-block img{
+    width: 20%;
+}
+.investment-block h1{
+    font-size: 2.5rem;
+}
+.investment-block .investment-descrption{
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+.investment-block .investment-learn{
+    background-color: #002970;
+    color: white;
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+.investment-block p{
+    margin-top: 20px;
+    font-size: 0.8rem;
+}
+.investment-image img{
+    width: 100%;
+}
+.bank-account-container{
+    background-image: none;
+    padding: 3% 0% 2% 7%;
+}
+.bank-account{
+    padding-top: 6%;
+}
+.store-links{
+    margin-top: 8%;
+}
+.store-links img{
+    width: 30%;
+}
+.credit-super-container{
+    display: flex;
+    margin: 2% 12%;
+    gap: 20px;
+}
+.credit-cards > img{
+    width: 30%;
+}
+.credit-cards h1{
+    font-size: 2.3rem;
+}
+.credit-cards p{
+    font-size: 1.2rem;
+}
+.credit-cards{
+    padding: 5%;
+    background-image: url("https://assetscdn1.paytm.com/images/catalog/view_item/1725638720587.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    border-radius: 20px;
+}
+.apply{
+    display: flex;
+    align-items: center;
+}
+.apply img{
+    width: 40%;
+}
+.apply a{
+    color: #002970;
+    border: 1px solid #002970;
+    border-radius: 25px;
+    padding:10px 20px;
+    margin-right: 5%;
+}
+.apply a:hover{
+    color:white;
+    background-color: #002970;
+}
+.footer-image{
+    margin-top: 7%;
+}
+.footer-image img{
+    width: 100%;
+}
+.super-market{
+    background-image: none;
+    background: linear-gradient(#D3F5FF, #FFFFFF);
+}

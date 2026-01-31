@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <textarea onkeyup="counter()" id="message-field"></textarea>
+    <p>No of Characters left : <span id="count"> 20</span></p>
+    <script>
+      function counter() {
+        let messageField = document.getElementById("message-field");
+        console.log(messageField.value);
+        if (messageField.value.length < 20) {
+          document.getElementById("count").innerHTML =
+            20 - messageField.value.length;
+        } else {
+          document.getElementById("count").innerHTML = 0;
+          messageField.value = messageField.value.substring(0, 20);
+        }
+      }
+    </script>
+  </body>
+</html>

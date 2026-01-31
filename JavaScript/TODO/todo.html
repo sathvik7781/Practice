@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <input type="text" placeholder="Enter a task" id="task" />
+      <button onclick="addTask()">Add Task</button>
+    </div>
+    <ul id="tasksList"></ul>
+    <script>
+      onload = function () {
+        loadTasks();
+      };
+      function addTask() {
+        let taskField = document.getElementById("task");
+        if (taskField.value == "") {
+          alert("Enter a task");
+          return false;
+        }
+        let existingTasks = getTasksFromStorage();
+        // console.log(existingTasks);
+        existingTasks.push(taskField.value);
+        // console.log(existingTasks);
+        localStorage.setItem("tasks", JSON.stringify(existingTasks));
+        taskField.value = "";
+        loadTasks();
+      }
+      function getTasksFromStorage() {
+        const tasks = localStorage.getItem("tasks");
+        return tasks ? JSON.parse(tasks) : [];
+      }
+      function loadTasks() {
+        let loadTasks = document.getElementById("tasksList");
+        tasksList.innerHTML = "";
+        let existingTasks = getTasksFromStorage();
+        existingTasks.forEach(function (i, index) {
+          let li = document.createElement("li");
+          li.innerHTML = `${i} <button onclick="deleteTask(${index})">Delete</button>`;
+          tasksList.appendChild(li);
+        });
+      }
+      function deleteTask(id) {
+        let existingTasks = getTasksFromStorage();
+        existingTasks.splice(id, 1);
+        localStorage.setItem("tasks", JSON.stringify(existingTasks));
+        loadTasks();
+      }
+    </script>
+  </body>
+</html>
